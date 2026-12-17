@@ -16,7 +16,13 @@ const poppins = Poppins({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://moralesmozart.github.io/biowox-landing/'),
+  metadataBase: new URL('https://moralesmozart.github.io/BioWox/'),
+  icons: {
+    icon: [
+      { url: '/favicon.svg', type: 'image/svg+xml' },
+      { url: '/favicon.ico' },
+    ],
+  },
   title: 'BioWox - Laboratório Médico em Tijucas | Exames Ocupacionais e Coletas Domiciliares',
   description: '🧬 Laboratório médico BioWox em Tijucas - SC. Especialista em exames laboratoriais de saúde ocupacional e coletas domiciliares. Aberto 24 horas. Rua 13 de Maio, 167, Sala 4.',
   keywords: 'laboratório tijucas, laboratório médico tijucas, exames ocupacionais tijucas, coletas domiciliares tijucas, laboratório biowox, exames laboratoriais tijucas, saúde ocupacional tijucas, laboratório 24 horas tijucas, microbiologia tijucas, análises clínicas tijucas',
@@ -37,7 +43,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: 'website',
     locale: 'pt_BR',
-    url: 'https://moralesmozart.github.io/biowox-landing/',
+    url: 'https://moralesmozart.github.io/BioWox/',
     title: 'BioWox - Laboratório Médico em Tijucas | Exames Ocupacionais',
     description: '🧬 Laboratório médico BioWox em Tijucas - SC. Exames ocupacionais, coletas domiciliares. Aberto 24 horas. Rua 13 de Maio, 167, Sala 4.',
     siteName: 'BioWox',
@@ -66,9 +72,6 @@ export default function RootLayout({
   return (
     <html lang="pt-BR" className={`${inter.variable} ${poppins.variable}`}>
       <head>
-        <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-        <link rel="icon" href="/favicon.ico" />
-        <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
         <meta name="theme-color" content="#10B981" />
       </head>
       <body className={`${inter.className} antialiased`}>
@@ -78,13 +81,13 @@ export default function RootLayout({
             __html: JSON.stringify({
               '@context': 'https://schema.org',
               '@type': 'MedicalBusiness',
-              '@id': 'https://moralesmozart.github.io/biowox-landing/#organization',
+              '@id': 'https://moralesmozart.github.io/BioWox/#organization',
               name: 'BioWox - Laboratório Médico',
               alternateName: 'Laboratório médico BioWox',
               description: 'Laboratório médico especializado em exames laboratoriais de saúde ocupacional e coletas domiciliares em Tijucas - SC',
-              url: 'https://moralesmozart.github.io/biowox-landing/',
-              logo: 'https://moralesmozart.github.io/biowox-landing/og-image.svg',
-              image: 'https://moralesmozart.github.io/biowox-landing/og-image.svg',
+              url: 'https://moralesmozart.github.io/BioWox/',
+              logo: 'https://moralesmozart.github.io/BioWox/og-image.svg',
+              image: 'https://moralesmozart.github.io/BioWox/og-image.svg',
               telephone: '+5548996927323',
               email: 'laboratoriomedicobiowox@gmail.com',
               address: {

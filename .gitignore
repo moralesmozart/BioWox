@@ -11,6 +11,14 @@ node_modules/
 /out/
 /build
 
+# Stale static export previously committed at the repo root.
+# Pages publishes the Actions artifact in /out, not these files.
+/index.html
+/index.txt
+/404.html
+/404/
+/_next/
+
 # Environment variables
 .env
 .env.local
